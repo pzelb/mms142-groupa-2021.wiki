@@ -18,7 +18,11 @@ The principle is straightforward: If you can't get the data closer to the data c
 ***
 
 **BIBLIOGRAPHY**
+
 [https://searchdatacenter.techtarget.com/definition/edge-computing](https://searchdatacenter.techtarget.com/definition/edge-computing)
+
 [https://www.frost.com/frost-perspectives/edge-computing-a-disruptive-technology-for-industrial-manufacturing/](https://www.frost.com/frost-perspectives/edge-computing-a-disruptive-technology-for-industrial-manufacturing/)
+
 [https://stlpartners.com/edge-computing/what-is-edge-computing/](https://stlpartners.com/edge-computing/what-is-edge-computing/) 
+
 [https://www.cbinsights.com/research/what-is-edge-computing/](https://www.cbinsights.com/research/what-is-edge-computing/) 
