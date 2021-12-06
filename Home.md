@@ -9,6 +9,7 @@ Our topic: **EDGE COMPUTING**
 
 
 ***
+# What is Edge Computing
 
 The principle is straightforward: If you can't get the data closer to the data center, get the data center closer to the data. 
 
