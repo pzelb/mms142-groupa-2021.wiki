@@ -17,6 +17,14 @@ The principle is straightforward: If you can't get the data closer to the data c
 
 ***
 
+# Benefits of Edge Computing
+
+* Speed - Multiple micro data centers = less reliance on cloud which avoids bandwidth traffic, latency issues, etc.
+* Security - Decentralized computing architecture makes it harder for attacks to be devastating (malware, phishing, DDOS) as the processes, storages, and applications are spread across multiple localized data centers.
+* Scalability - It is not demanding in terms of resources compared to having to maintain a fully-pledged data center that needs proper maintenance and substantial bandwidth allocation.
+* Versatility - By having edge data centers, it is possible to make changes depending on the end-users preference or target a market trend without completely altering the IT infrastructure. 
+* Reliability - Edge computing chases almost all loose ends of a centralized data center. It reduces the risk of complete collapse of the server in case of an outage, data can be rerouted through multiple gateways that increases the speed of which you get the information and it increases efficiency of data exchange between two machines.
+
 **BIBLIOGRAPHY**
 
 [https://searchdatacenter.techtarget.com/definition/edge-computing](https://searchdatacenter.techtarget.com/definition/edge-computing)
@@ -26,3 +34,5 @@ The principle is straightforward: If you can't get the data closer to the data c
 [https://stlpartners.com/edge-computing/what-is-edge-computing/](https://stlpartners.com/edge-computing/what-is-edge-computing/) 
 
 [https://www.cbinsights.com/research/what-is-edge-computing/](https://www.cbinsights.com/research/what-is-edge-computing/) 
+
+[https://www.vxchnge.com/blog/the-5-best-benefits-of-edge-computing](https://www.vxchnge.com/blog/the-5-best-benefits-of-edge-computing)
