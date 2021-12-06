@@ -25,6 +25,10 @@ The principle is straightforward: If you can't get the data closer to the data c
 * Versatility - By having edge data centers, it is possible to make changes depending on the end-users preference or target a market trend without completely altering the IT infrastructure. 
 * Reliability - Edge computing chases almost all loose ends of a centralized data center. It reduces the risk of complete collapse of the server in case of an outage, data can be rerouted through multiple gateways that increases the speed of which you get the information and it increases efficiency of data exchange between two machines.
 
+# How is it considered disruptive
+-> takes time (to become mainstream)
+-> offers something slightly unique
+
 **BIBLIOGRAPHY**
 
 [https://searchdatacenter.techtarget.com/definition/edge-computing](https://searchdatacenter.techtarget.com/definition/edge-computing)
