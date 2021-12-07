@@ -11,9 +11,11 @@ Our topic: **EDGE COMPUTING**
 ***
 # What is Edge Computing
 
-The principle is straightforward: If you can't get the data closer to the data center, get the data center closer to the data. 
+Edge Computing is an "alternative" way to compute, store, and process data. It is set in between the device and the cloud to help lessen latency and increase computing and analysis speed. 
 
-“Edge computing brings processing capabilities closer to the end user/device/source of data which eliminates the journey to the cloud data centre and reduces latency.”
+> "The principle is straightforward: If you can't get the data closer to the data center, get the data center closer to the data." - Stephen Bigelow
+
+> “Edge computing brings processing capabilities closer to the end-user/device/source of data which eliminates the journey to the cloud data centre and reduces latency.” - Dalia Adib
 
 
 ***
@@ -32,15 +34,16 @@ Cloud computing in the most simplest form is any computing processes that are do
 
 # Current Status of cloud servers and edge computing
 * 
+
 # What makes an innovation disruptive
 -> takes time (to become mainstream)
 
--> offers something slightly unique
+-> offers something unique
 
 -> when entrepreneurs offer a service that more or less is similar to existing services except, with additional features
 
 ## How is Edge Computing considered disruptive
-* 
+* it is currently under research and many beta testing. That said, it'll take time for it to be set for public use. 
 
 ***
 # **BIBLIOGRAPHY**
