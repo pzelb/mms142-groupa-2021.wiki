@@ -17,6 +17,11 @@ Edge Computing is an "alternative" way to compute, store, and process data. It i
 
 > “Edge computing brings processing capabilities closer to the end-user/device/source of data which eliminates the journey to the cloud data centre and reduces latency.” - Dalia Adib
 
+Edge computing enables the selective processing of data at different levels. Then, it sorts them into two main categories as follows.
+
+* “Hot” Data: Hot data provides a critical signal that must be transferred to the supervision system of the production line to act accordingly.
+
+* “Cold” Data: Cold data is typically a series of historical data containing parameters like pressure and temperature, which is helpful for subsequent predictive processing.
 
 ***
 
