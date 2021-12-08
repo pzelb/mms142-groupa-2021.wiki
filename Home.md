@@ -24,6 +24,10 @@ Edge computing enables the selective processing of data at different levels. The
 * “Cold” Data: Cold data is typically a series of historical data containing parameters like pressure and temperature, which is helpful for subsequent predictive processing.
 
 ***
+# How Does Edge Computing Work?
+
+Edge computing is based on decentralized data processing: rather than sending data to a distant data center, the data is processed in the devices that aggregate the data – or in close proximity to them. This is done primarily to reduce latency times, which results in a significant speed advantage, particularly for applications requiring near-real-time data. Moreover, companies can save money on bandwidth, data volume, and cloud storage space if data processing is done locally. Sensitive data and specially developed algorithms are kept on-site and do not migrate to the cloud. The technology was created primarily to deal with the exponential growth of IoT devices and the data they generate.
+
 
 # Benefits of Edge Computing
 
@@ -31,7 +35,7 @@ Edge computing enables the selective processing of data at different levels. The
 * Security - Decentralized computing architecture makes it harder for attacks to be devastating (malware, phishing, DDOS) as the processes, storages, and applications are spread across multiple localized data centers.
 * Scalability - It is not demanding in terms of resources compared to having to maintain a fully-pledged data center that needs proper maintenance and substantial bandwidth allocation.
 * Versatility - By having edge data centers, it is possible to make changes depending on the end-users preference or target a market trend without completely altering the IT infrastructure. 
-* Reliability - Edge computing chases almost all loose ends of a centralized data center. It reduces the risk of complete collapse of the server in case of an outage, data can be rerouted through multiple gateways that increases the speed of which you get the information and it increases efficiency of data exchange between two machines.
+* Reliability - Edge computing chases almost all loose ends of a centralized data center. It reduces the risk of complete collapse of the server in case of an outage, data can be rerouted through multiple gateways that increases the speed of which you get the information and it increases the efficiency of data exchange between two machines.
 
 # Difference of Edge Computing and Cloud Computing
 
@@ -83,3 +87,5 @@ Cloud computing in the most simplest form is any computing processes that are do
 [https://www.cisco.com/c/en/us/solutions/computing/what-is-edge-computing.html](https://www.cisco.com/c/en/us/solutions/computing/what-is-edge-computing.html)
 
 [https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/?sh=2da925758395](https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/?sh=2da925758395)
+
+[https://thecustomizewindows.com/2021/07/how-does-edge-computing-work/](https://thecustomizewindows.com/2021/07/how-does-edge-computing-work/)
