@@ -45,7 +45,7 @@ Cloud computing in the most simplest form is any computing processes that are do
 ## How is Edge Computing considered disruptive
 * it is currently under research and many beta testing. That said, it'll take time for it to be set for public use. 
 
-````# Types of Edge Computing
+# Types of Edge Computing
 *   **Fog computing** puts data, compute, storage and applications closer to the user or *Internet of Things* device where data needs processing. This creates fog outside the centralized cloud and reduces the data transfer times necessary to process data.
 *   **Multi-access Edge Computing** has ultra-low latency, high bandwidth and real-time access to radio network informations. According to the European Telecommunications Standards Institute (ETSI) definition, this offers application developers and content providers cloud-computing capabilities and an IT service environment at the edge of the network. 
 *   **Micro data centers** are highly mobile and rugged. When highly flexible, they can be custom built and configured to suit the implementation requirements of unique situations. This allows them to be rapidly deployed to underserved areas or something like disaster centers. 
