@@ -49,7 +49,8 @@ Cloud computing in the most simplest form is any computing processes that are do
 *   **Fog computing** puts data, compute, storage and applications closer to the user or *Internet of Things* device where data needs processing. This creates fog outside the centralized cloud and reduces the data transfer times necessary to process data.
 *   **Multi-access Edge Computing** has ultra-low latency, high bandwidth and real-time access to radio network informations. According to the European Telecommunications Standards Institute (ETSI) definition, this offers application developers and content providers cloud-computing capabilities and an IT service environment at the edge of the network. 
 *   **Micro data centers** are highly mobile and rugged. When highly flexible, they can be custom built and configured to suit the implementation requirements of unique situations. This allows them to be rapidly deployed to underserved areas or something like disaster centers. 
-
+*   **Cloudlets** are modeled after clouds. They are mobile small-scale data centers placed in close proximity to edge devices. They improve resource-intensive and interactive mobile apps through  low-latency computing resources.
+*    **Emergency response units** are self-contained and they establish interoperable communications for first responders in emergency situations. It makes them easy to deploy to any crisis site with the help of a highly skilled Tactical Operations team. 
 
 
 ***
