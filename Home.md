@@ -32,6 +32,11 @@ Edge Computing is an "alternative" way to compute, store, and process data. It i
 
 Cloud computing in the most simplest form is any computing processes that are done via the internet. All the data are accessed, stored, and processed through the web which are all located in a massive storage system of data called data centers. Edge computing on the other hand, can be seen as sort of the "middleman" that places all the computing resources closer to the user instead of having to travel from the main server and back which can cause latency issues. It is like storing it in a cache memory for later use. Edge computing is a game-breaking concept that when it is implemented alongside what we have now which is cloud computing, can solve a lot of security risks, delays, and better user experience.
 
+# How Edge Computing enables Industry 4.0
+* Interoperability - the capability to work with other systems now and in the future, future-proofed.
+* Granularity - The more granular the data, the more detailed it is and the more precise analysis can be.
+* Inclusive - equipped with both physical and informational identities.
+
 # Current Status of cloud servers and edge computing
 * 
 
@@ -71,3 +76,5 @@ Cloud computing in the most simplest form is any computing processes that are do
 [https://www.pcmag.com/news/what-is-cloud-computing](https://www.pcmag.com/news/what-is-cloud-computing)
 
 [https://www.cisco.com/c/en/us/solutions/computing/what-is-edge-computing.html](https://www.cisco.com/c/en/us/solutions/computing/what-is-edge-computing.html)
+
+[https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/?sh=2da925758395](https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/?sh=2da925758395)
