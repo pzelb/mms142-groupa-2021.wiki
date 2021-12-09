@@ -47,7 +47,8 @@ Cloud computing in the most simplest form is any computing processes that are do
 * Inclusive - equipped with both physical and informational identities.
 
 # Current Status of cloud servers and edge computing
-* 
+* Cloud adoption grew significantly in 2020 because of COVID-19. Plenty of the enterprises surveyed by Flexera (2021) have been adopting the multi-cloud approach as their dominant strategy to maximize the use of both multiple public and multiple private clouds. 
+Despite the complexity and dynamic nature of the multi-cloud environment, public cloud spend has been increasing because of the demand of organizations. This may be attributed to the cloud's scalability, economy and reach. 
 
 # What makes an innovation disruptive
 -> takes time (to become mainstream)
@@ -89,3 +90,5 @@ Cloud computing in the most simplest form is any computing processes that are do
 [https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/?sh=2da925758395](https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/?sh=2da925758395)
 
 [https://thecustomizewindows.com/2021/07/how-does-edge-computing-work/](https://thecustomizewindows.com/2021/07/how-does-edge-computing-work/)
+
+[https://www.flexera.com/blog/cloud/cloud-computing-trends-2021-state-of-the-cloud-report/]
