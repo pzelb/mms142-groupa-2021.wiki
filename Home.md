@@ -91,4 +91,4 @@ Despite the complexity and dynamic nature of the multi-cloud environment, public
 
 [https://thecustomizewindows.com/2021/07/how-does-edge-computing-work/](https://thecustomizewindows.com/2021/07/how-does-edge-computing-work/)
 
-[https://www.flexera.com/blog/cloud/cloud-computing-trends-2021-state-of-the-cloud-report/]
+https://www.flexera.com/blog/cloud/cloud-computing-trends-2021-state-of-the-cloud-report/
