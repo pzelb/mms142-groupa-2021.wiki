@@ -23,6 +23,8 @@ Edge computing enables the selective processing of data at different levels. The
 
 * “Cold” Data: Cold data is typically a series of historical data containing parameters like pressure and temperature, which is helpful for subsequent predictive processing.
 
+Edge computing is a distributed computing framework that brings enterprise applications closer to data sources such as IoT devices or local edge servers. This proximity to data at its source can deliver strong business benefits, including faster insights, improved response times and better bandwidth availability. - IBM
+
 ***
 # How Does Edge Computing Work?
 
@@ -90,5 +92,7 @@ Despite the complexity and dynamic nature of the multi-cloud environment, public
 [https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/?sh=2da925758395](https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/?sh=2da925758395)
 
 [https://thecustomizewindows.com/2021/07/how-does-edge-computing-work/](https://thecustomizewindows.com/2021/07/how-does-edge-computing-work/)
+
+[https://www.ibm.com/cloud/what-is-edge-computing](https://www.ibm.com/cloud/what-is-edge-computing)
 
 https://www.flexera.com/blog/cloud/cloud-computing-trends-2021-state-of-the-cloud-report/
