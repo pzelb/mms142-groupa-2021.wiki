@@ -62,7 +62,7 @@ Despite the complexity and dynamic nature of the multi-cloud environment, public
 ## How is Edge Computing considered disruptive
 * it is currently under research and many beta testing. That said, it'll take time for it to be set for public use. 
 * Edge computing is a disruptive technology because it merges information technology (IT) and operational technology (OT) to match the growth of cloud computing, which generates a significant amount of data and high latencies.
-Edge computing accelerates acquiring, storing and processing data because it places OT's data aggregation and IT's early analytics and computing next to each other. It essentially pulls specific functions of both technologies together to ease the back and forth flow of data and control. The closer data processing and decision making are, the faster and more secure the flow becomes. In other words, edge computing doesn't exist to replace cloud computing; its purpose is to simply improve the performance and lower the cost of the cloud. 
+Edge computing accelerates acquiring, storing and processing data because it places OT's data aggregation and IT's early analytics and computing next to each other. It essentially pulls specific functions of both technologies together to ease the back and forth flow of data and control. The closer data processing and decision making are, the faster and more secure the flow becomes. In other words, edge computing doesn't exist to replace cloud computing; its purpose is to simply improve the performance and lower the cost of the cloud. The catch is the increasing demand for IoT devices, which do not need the cloud's centralized data storage feature to operate. Edge computing appeals to IoT because the former's decentralized infrastructure allows computations to take place in real-time.
 
 # Types of Edge Computing
 *   **Fog computing** puts data, compute, storage and applications closer to the user or *Internet of Things* device where data needs processing. This creates fog outside the centralized cloud and reduces the data transfer times necessary to process data.
@@ -98,3 +98,5 @@ Edge computing accelerates acquiring, storing and processing data because it pla
 [https://www.ibm.com/cloud/what-is-edge-computing](https://www.ibm.com/cloud/what-is-edge-computing)
 
 [https://www.flexera.com/blog/cloud/cloud-computing-trends-2021-state-of-the-cloud-report/](https://www.flexera.com/blog/cloud/cloud-computing-trends-2021-state-of-the-cloud-report/)
+
+[https://phoenixnap.com/blog/edge-computing-vs-cloud-computing](https://phoenixnap.com/blog/edge-computing-vs-cloud-computing)
