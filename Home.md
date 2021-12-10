@@ -61,6 +61,8 @@ Despite the complexity and dynamic nature of the multi-cloud environment, public
 
 ## How is Edge Computing considered disruptive
 * it is currently under research and many beta testing. That said, it'll take time for it to be set for public use. 
+* Edge computing is a disruptive technology because it merges information technology (IT) and operational technology (OT) to match the growth of IoT, which generates a significant amount of data and consequently, high latencies.
+The edge accelerates acquiring, storing and processing data because it places OT's data aggregation and IT's early analytics and computing next to each other. The closer processing and decision making are, the faster and more secure the technology becomes.
 
 # Types of Edge Computing
 *   **Fog computing** puts data, compute, storage and applications closer to the user or *Internet of Things* device where data needs processing. This creates fog outside the centralized cloud and reduces the data transfer times necessary to process data.
