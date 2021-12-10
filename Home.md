@@ -17,6 +17,10 @@ Edge Computing is an "alternative" way to compute, store, and process data. It i
 
 > “Edge computing brings processing capabilities closer to the end-user/device/source of data which eliminates the journey to the cloud data centre and reduces latency.” - Dalia Adib
 
+> “If we think about a hub-and-spoke model, the cloud is the hub and everything on the outside of the spokes is the edge.” - Ryan Martin, principal analyst with ABI Research
+
+> “Edge computing is about processing data locally, and cloud computing is about processing data in a data center or public cloud.” - Nima Negahban, CTO of Kinetica
+
 Edge computing enables the selective processing of data at different levels. Then, it sorts them into two main categories as follows.
 
 * “Hot” Data: Hot data provides a critical signal that must be transferred to the supervision system of the production line to act accordingly.
@@ -42,6 +46,10 @@ Edge computing is based on decentralized data processing: rather than sending da
 # Difference of Edge Computing and Cloud Computing
 
 Cloud computing in the most simplest form is any computing processes that are done via the internet. All the data are accessed, stored, and processed through the web which are all located in a massive storage system of data called data centers. Edge computing on the other hand, can be seen as sort of the "middleman" that places all the computing resources closer to the user instead of having to travel from the main server and back which can cause latency issues. It is like storing it in a cache memory for later use. Edge computing is a game-breaking concept that when it is implemented alongside what we have now which is cloud computing, can solve a lot of security risks, delays, and better user experience.
+
+## Edge is more of an extension to cloud rather than a competition
+
+“By processing incoming data at the edge, less information needs to be sent to the cloud and back. This also significantly reduces processing latency. A good analogy would be a popular pizza restaurant that opens smaller branches in more neighborhoods, since a pie baked at the main location would get cold on its way to a distant customer.” - Michael Clegg
 
 # How Edge Computing enables Industry 4.0
 * Interoperability - the capability to work with other systems now and in the future, future-proofed.
@@ -98,5 +106,7 @@ Edge computing accelerates acquiring, storing and processing data because it pla
 [https://www.ibm.com/cloud/what-is-edge-computing](https://www.ibm.com/cloud/what-is-edge-computing)
 
 [https://www.flexera.com/blog/cloud/cloud-computing-trends-2021-state-of-the-cloud-report/](https://www.flexera.com/blog/cloud/cloud-computing-trends-2021-state-of-the-cloud-report/)
+
+[https://enterprisersproject.com/article/2019/7/edge-computing-explained-plain-english](https://enterprisersproject.com/article/2019/7/edge-computing-explained-plain-english)
 
 [https://phoenixnap.com/blog/edge-computing-vs-cloud-computing](https://phoenixnap.com/blog/edge-computing-vs-cloud-computing)
