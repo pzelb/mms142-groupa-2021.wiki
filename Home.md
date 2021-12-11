@@ -59,7 +59,7 @@ With its following aspects
 * Granularity - The more granular the data, the more detailed it is and the more precise analysis can be.
 * Inclusive - equipped with both physical and informational identities.
 
-Edge computing will become one of the most important forms of computer processing systems that can push us through the 4th Industrial Evolution. 
+Edge computing is an essential form of computer processing that can push us through the 4th Industrial Evolution. 
 
 # Current Status of cloud servers and edge computing
 * Cloud adoption grew significantly in 2020 because of COVID-19. Plenty of the enterprises surveyed by Flexera (2021) have been adopting the multi-cloud approach as their dominant strategy to maximize the use of both multiple public and multiple private clouds. 
