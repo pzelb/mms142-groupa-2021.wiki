@@ -59,6 +59,7 @@ Cloud computing in the most simplest form is any computing processes that are do
 # Current Status of cloud servers and edge computing
 * Cloud adoption grew significantly in 2020 because of COVID-19. Plenty of the enterprises surveyed by Flexera (2021) have been adopting the multi-cloud approach as their dominant strategy to maximize the use of both multiple public and multiple private clouds. 
 Despite the complexity and dynamic nature of the multi-cloud environment, public cloud spend has been increasing because of the demand of organizations. This may be attributed to the cloud's scalability, economy and reach. 
+* Since edge computing is IoT-oriented, developers have been looking for sustainable ways of coping with the predicted volume of data IoT devices will be producing in the near future (Atos, 2021). The prevailing architecture of IoT is still centralized, so furthering the improvement of connectivity and response times through better edge data handling and security, edge software frameworks, function control and standardization are currently in the works.
 
 # What makes an innovation disruptive
 -> takes time (to become mainstream)
@@ -110,3 +111,5 @@ Edge computing accelerates acquiring, storing and processing data because it pla
 [https://enterprisersproject.com/article/2019/7/edge-computing-explained-plain-english](https://enterprisersproject.com/article/2019/7/edge-computing-explained-plain-english)
 
 [https://phoenixnap.com/blog/edge-computing-vs-cloud-computing](https://phoenixnap.com/blog/edge-computing-vs-cloud-computing)
+
+[https://atos.net/wp-content/uploads/2021/08/atos-2021-perspective-on-edge-computing-white-paper.pdf](https://atos.net/wp-content/uploads/2021/08/atos-2021-perspective-on-edge-computing-white-paper.pdf)
