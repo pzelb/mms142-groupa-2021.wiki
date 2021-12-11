@@ -52,13 +52,14 @@ Cloud computing in the most simplest form is any computing processes that are do
 “By processing incoming data at the edge, less information needs to be sent to the cloud and back. This also significantly reduces processing latency. A good analogy would be a popular pizza restaurant that opens smaller branches in more neighborhoods, since a pie baked at the main location would get cold on its way to a distant customer.” - Michael Clegg
 
 # How Edge Computing enables Industry 4.0
- Industry 4.0 (The Fourth Industrial Evolution)(4IR) is a breakthrough for technology as it is comprised of inventions that pushes the limits of the 3d world and the digital world. It is where technology makes use of data and smart machinery to improve and alter the human experience and livelihood. However, there are certain limitations that Industry 4.0 faces. Mainly it involves speed, versatility, and tech resources. This is where Edge Computing initiates the proper transition to the 4IR. 
+ Industry 4.0 (The Fourth Industrial Evolution)(4IR) is a breakthrough for technology as it is comprised of inventions that push the limits of the 3d world and the digital world. It is where technology makes use of data and smart machinery to improve and alter the human experience and livelihood. However, there are certain limitations that Industry 4.0 faces. Mainly it involves speed, versatility, and tech resources. This is where Edge Computing initiates the proper transition to the 4IR. 
 
 With its following aspects
 * Interoperability - the capability to work with other systems now and in the future, future-proofed.
 * Granularity - The more granular the data, the more detailed it is and the more precise analysis can be.
 * Inclusive - equipped with both physical and informational identities.
-Edge computing becomes one of the most important forms of computer processing systems that can push us through the 4th Industrial Evolution. 
+
+Edge computing will become one of the most important forms of computer processing systems that can push us through the 4th Industrial Evolution. 
 
 # Current Status of cloud servers and edge computing
 * Cloud adoption grew significantly in 2020 because of COVID-19. Plenty of the enterprises surveyed by Flexera (2021) have been adopting the multi-cloud approach as their dominant strategy to maximize the use of both multiple public and multiple private clouds. 
