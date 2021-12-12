@@ -30,7 +30,7 @@ Edge computing enables the selective processing of data at different levels. The
 Edge computing is a distributed computing framework that brings enterprise applications closer to data sources such as IoT devices or local edge servers. This proximity to data at its source can deliver strong business benefits, including faster insights, improved response times and better bandwidth availability. - IBM
 
 
-This technology's earliest goal was to reduce the strain on the computer infrastructure. In addition, as stated in recent research, to extend the battery life of mobile devices. Today, speech-recognition systems such as Google, Apple, and Amazon operate in a similar manner. Satyanarayanan et al. built on this concept in their 2001 article "Ubiquitous computing: vision and issues," using pervasive computing as an example.
+The technology's earliest goal was to reduce the strain on the computer infrastructure. In addition, as stated in recent research, to extend the battery life of mobile devices. Today, speech-recognition systems such as Google, Apple, and Amazon operate in a similar manner. Satyanarayanan et al. built on this concept in their 2001 article "Ubiquitous computing: vision and issues," using pervasive computing as an example.
 
 ***
 # How Does Edge Computing Work?
