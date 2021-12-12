@@ -29,6 +29,9 @@ Edge computing enables the selective processing of data at different levels. The
 
 Edge computing is a distributed computing framework that brings enterprise applications closer to data sources such as IoT devices or local edge servers. This proximity to data at its source can deliver strong business benefits, including faster insights, improved response times and better bandwidth availability. - IBM
 
+
+This technology's earliest goal was to reduce the strain on the computer infrastructure. In addition, as stated in recent research, to extend the battery life of mobile devices. Today, speech-recognition systems such as Google, Apple, and Amazon operate in a similar manner. Satyanarayanan et al. built on this concept in their 2001 article "Ubiquitous computing: vision and issues," using pervasive computing as an example.
+
 ***
 # How Does Edge Computing Work?
 
@@ -77,15 +80,16 @@ Despite the complexity and dynamic nature of the multi-cloud environment, public
 -> when entrepreneurs offer a service that more or less is similar to existing services except, with additional features
 
 ## How is Edge Computing considered disruptive
+* Edge computing can be traced back to the 1990s to Akamai's content delivery network (CDN). The idea back then was to place nodes closer to the end-user geographically for the transmission of cached data such as images and movies. It introduces a system that provides low-end to new customers.
 * it is currently under research and many beta testing. That said, it'll take time for it to be set for public use. 
 * Edge computing is a disruptive technology because it merges information technology (IT) and operational technology (OT) to match the growth of cloud computing, which generates a significant amount of data and high latencies.
-Edge computing accelerates acquiring, storing and processing data because it places OT's data aggregation and IT's early analytics and computing next to each other. It essentially pulls specific functions of both technologies together to ease the back and forth flow of data and control. The closer data processing and decision making are, the faster and more secure the flow becomes. In other words, edge computing doesn't exist to replace cloud computing; its purpose is to simply improve the performance and lower the cost of the cloud. The catch is the increasing demand for IoT devices, which do not need the cloud's centralized data storage feature to operate. Edge computing appeals to IoT because the former's decentralized infrastructure enables real-time computing—a function cloud computing does not offer.
+Edge computing accelerates acquiring, storing, and processing data because it places OT's data aggregation and IT's early analytics and computing next to each other. It essentially pulls specific functions of both technologies together to ease the back and forth flow of data and control. The closer data processing and decision-making are, the faster and more secure the flow becomes. In other words, edge computing doesn't exist to replace cloud computing; its purpose is to simply improve the performance and lower the cost of the cloud. The catch is the increasing demand for IoT devices, which do not need the cloud's centralized data storage feature to operate. Edge computing appeals to IoT because the former's decentralized infrastructure enables real-time computing—a function cloud computing does not offer.
 
 # Types of Edge Computing
 *   **Fog computing** puts data, compute, storage and applications closer to the user or *Internet of Things* device where data needs processing. This creates fog outside the centralized cloud and reduces the data transfer times necessary to process data.
-*   **Multi-access Edge Computing** has ultra-low latency, high bandwidth and real-time access to radio network informations. According to the European Telecommunications Standards Institute (ETSI) definition, this offers application developers and content providers cloud-computing capabilities and an IT service environment at the edge of the network. 
-*   **Micro data centers** are highly mobile and rugged. When highly flexible, they can be custom built and configured to suit the implementation requirements of unique situations. This allows them to be rapidly deployed to underserved areas or something like disaster centers. 
-*   **Cloudlets** are modeled after clouds. They are mobile small-scale data centers placed in close proximity to edge devices. They improve resource-intensive and interactive mobile apps through  low-latency computing resources.
+*   **Multi-access Edge Computing** has ultra-low latency, high bandwidth and real-time access to radio network information. According to the European Telecommunications Standards Institute (ETSI) definition, this offers application developers and content providers cloud-computing capabilities and an IT service environment at the edge of the network. 
+*   **Micro data centers** are highly mobile and rugged. When highly flexible, they can be custom-built and configured to suit the implementation requirements of unique situations. This allows them to be rapidly deployed to underserved areas or something like disaster centers. 
+*   **Cloudlets** are modeled after clouds. They are mobile small-scale data centers placed in close proximity to edge devices. They improve resource-intensive and interactive mobile apps through low-latency computing resources.
 *    **Emergency response units** are self-contained and they establish interoperable communications for first responders in emergency situations. It makes them easy to deploy to any crisis site with the help of a highly skilled Tactical Operations team. 
 
 
@@ -121,3 +125,5 @@ Edge computing accelerates acquiring, storing and processing data because it pla
 [https://phoenixnap.com/blog/edge-computing-vs-cloud-computing](https://phoenixnap.com/blog/edge-computing-vs-cloud-computing)
 
 [https://atos.net/wp-content/uploads/2021/08/atos-2021-perspective-on-edge-computing-white-paper.pdf](https://atos.net/wp-content/uploads/2021/08/atos-2021-perspective-on-edge-computing-white-paper.pdf)
+
+[https://blog.bosch-si.com/bosch-iot-suite/cloud-and-edge-computing-for-iot-a-short-history]
