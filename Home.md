@@ -96,34 +96,37 @@ Edge computing accelerates acquiring, storing, and processing data because it pl
 ***
 # **BIBLIOGRAPHY**
 
-Bigelow, S. J. (n.d.). What is Edge Computing? Everything you need to know. SearchDataCenter TechTarget. https://searchdatacenter.techtarget.com/definition/edge-computing
-
-Frost&Sullivan. (2018, May 30). Edge Computing: A Disruptive Technology for Industrial Manufacturing. Frost&Sullivan. https://www.frost.com/frost-perspectives/edge-computing-a-disruptive-technology-for-industrial-manufacturing/
 
 Adib, D. (n.d.). Edge Computing - What is Edge Computing?. STL Partners. https://stlpartners.com/edge-computing/what-is-edge-computing/
 
-CBInsights. (2021, March 11). What is Edge Computing?. CBInsights. https://www.cbinsights.com/research/what-is-edge-computing/
+Aktaş, I. (n.d.) Cloud and edge computing for IoT: a short history. Bosch ConnectedWorld Blog. https://blog.bosch-si.com/bosch-iot-suite/cloud-and-edge-computing-for-iot-a-short-history/
 
-Gyarmathy, K. (2021, April 29). The Benefits, Potential, and Future of Edge Computing. vXchnge. https://www.vxchnge.com/blog/the-5-best-benefits-of-edge-computing
+Bigelow, S. J. (n.d.). What is Edge Computing? Everything you need to know. SearchDataCenter TechTarget. https://searchdatacenter.techtarget.com/definition/edge-computing
 
 Carr, D. F. (2020, April 9). Edge Computing vs. Cloud Computing: What's the difference?. The Enterprisers Project. https://enterprisersproject.com/article/2020/4/edge-computing-vs-cloud-what-is-difference
 
-Griffith, E. (2020, June 9). What is Cloud Computing?. PCMag. https://www.pcmag.com/news/what-is-cloud-computing
+CBInsights. (2021, March 11). What is Edge Computing?. CBInsights. https://www.cbinsights.com/research/what-is-edge-computing/
 
 Cisco. (n.d.). What is Edge Computing?. Cisco. https://www.cisco.com/c/en/us/solutions/computing/what-is-edge-computing.html
 
-Pelizzo, G. (2021, December 6). How Edge Computing Enables Industry 4.0. Forbes. https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/
+Couteau, V., Cuartero, J., El-Qasem, R., Ferrer, A. J., Jogkelar K., Llanes, M., Pfeil, M., Ranz, J., Thornicke, W., Purswani, P., Cavanillas, J. M., 
+
+Derradji, S., & Jimenez, F. J. R. (2021). A 2021 perspective on edge computing [White Paper]. Atos. https://atos.net/wp-content/uploads/2021/08/atos-2021-perspective-on-edge-computing-white-paper.pdf
+
+Frost&Sullivan. (2018, May 30). Edge Computing: A Disruptive Technology for Industrial Manufacturing. Frost&Sullivan. https://www.frost.com/frost-perspectives/edge-computing-a-disruptive-technology-for-industrial-manufacturing/
 
 Ghosh, A. (2021, July 11). How Does Edge Computing Work?. The Customize Windows. https://thecustomizewindows.com/2021/07/how-does-edge-computing-work/
 
+Griffith, E. (2020, June 9). What is Cloud Computing?. PCMag. https://www.pcmag.com/news/what-is-cloud-computing
+
+Gyarmathy, K. (2021, April 29). The Benefits, Potential, and Future of Edge Computing. vXchnge. https://www.vxchnge.com/blog/the-5-best-benefits-of-edge-computing
+
 IBM. (n.d.). What is Edge Computing?. IBM. https://www.ibm.com/cloud/what-is-edge-computing
+
+Jevtic, G. (2019, December 2). Edge Computing vs Cloud Computing: Key Differences. phoenixNAP. https://phoenixnap.com/blog/edge-computing-vs-cloud-computing
 
 Luxner, T. (2021, March 15). Cloud Computing Trends: 2021 State of the Cloud Report. Flexera. https://www.flexera.com/blog/cloud/cloud-computing-trends-2021-state-of-the-cloud-report/
 
 Overby, S. (2020, November 30). How to explain edge computing in plain English. The Enterprisers Project. https://enterprisersproject.com/article/2019/7/edge-computing-explained-plain-english
 
-Jevtic, G. (2019, December 2). Edge Computing vs Cloud Computing: Key Differences. phoenixNAP. https://phoenixnap.com/blog/edge-computing-vs-cloud-computing
-
-Couteau, V., Cuartero, J., El-Qasem, R., Ferrer, A. J., Jogkelar K., Llanes, M., Pfeil, M., Ranz, J., Thornicke, W., Purswani, P., Cavanillas, J. M., Derradji, S., & Jimenez, F. J. R. (2021). A 2021 perspective on edge computing [White Paper]. Atos. https://atos.net/wp-content/uploads/2021/08/atos-2021-perspective-on-edge-computing-white-paper.pdf
-
-Aktaş, I. (n.d.) Cloud and edge computing for IoT: a short history. Bosch ConnectedWorld Blog. https://blog.bosch-si.com/bosch-iot-suite/cloud-and-edge-computing-for-iot-a-short-history/
+Pelizzo, G. (2021, December 6). How Edge Computing Enables Industry 4.0. Forbes. https://www.forbes.com/sites/forbestechcouncil/2021/12/06/how-edge-computing-enables-industry-40/
